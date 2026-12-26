@@ -1,0 +1,169 @@
+{
+  "author": "xiaohuang-6",
+  "claim": "partial result",
+  "compiler_verified": "g++ (SUSE Linux) 14.3.0 -O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror",
+  "files": {
+    "README.md": {
+      "bytes": 2846,
+      "sha256": "a32d92b50619fdbdaec5777b2b02fbf8a198ba4540f67847411f4fa2a947052a"
+    },
+    "archive/README.md": {
+      "bytes": 945,
+      "sha256": "2ad669727b50965d52fe97637ca9b8e9ccf6b97e9c017b1fd0ce328ccaa24421"
+    },
+    "archive/problem.json": {
+      "bytes": 3468,
+      "sha256": "bcef108b0157c1767000468b207c44f79da4ef889c86f845a29816996621e089"
+    },
+    "archive/results_0.json.gz": {
+      "bytes": 1217793,
+      "sha256": "b5278b094f93b4fa17f41190a4df805561de5ba4e48c424f1f8235386bb98c9a"
+    },
+    "archive/results_1.json.gz": {
+      "bytes": 1219982,
+      "sha256": "a3f6f306af0e63b66d0b6592ad8acd0a52feb2500364ea6a50803a7b48090aeb"
+    },
+    "archive/results_2.json.gz": {
+      "bytes": 1215481,
+      "sha256": "ab5f5cc41fea90d5bd8a6371756c9642f62edb0d88b278eecaef71d4523485b9"
+    },
+    "archive/results_3.json.gz": {
+      "bytes": 1218806,
+      "sha256": "d5b6cb09ce52f90479522451463a8a776219fe0894242c01509b708f3364321b"
+    },
+    "archive/solve.cpp": {
+      "bytes": 3044,
+      "sha256": "849d81c8bf378448e52050a79fbed24a107eea7fd93f6175724458f615f6b3c8"
+    },
+    "check_output.txt": {
+      "bytes": 2846,
+      "sha256": "c805aa443043207183caf4a775ea47af412a49c67ac2b264b69ce9ee3e8801a1"
+    },
+    "data/archive_manifest.json": {
+      "bytes": 1698,
+      "sha256": "3840e5d0b386ecc7a76a1d11255c4230059ce6cdfe88bf8fe0046cc70c37746a"
+    },
+    "data/literature_audit.json": {
+      "bytes": 5791,
+      "sha256": "e733387bc579d03c74c171efef097cc298f94e74fae3305031620163bf155d92"
+    },
+    "log.md": {
+      "bytes": 4340,
+      "sha256": "bb0af34e6499e0117a79e168cf853de0486975c41c6175d20e7b4eb8ca4aafc0"
+    },
+    "proof.md": {
+      "bytes": 23720,
+      "sha256": "eacfd39a4201833c5bfb42191592bdcef722ddff0d3b8da15023f22d5614bf97"
+    },
+    "src/audit_archive_check.py": {
+      "bytes": 5136,
+      "sha256": "8576de08047667ea2ab92b39ce4adcc8b225033e23d7b552e05c21103883ea49"
+    },
+    "src/check_combined.py": {
+      "bytes": 12417,
+      "sha256": "d0e93e6e3306f2df27033411370ccad14270c89e98a4463dfbd9178dfb525701"
+    },
+    "src/solve_fixed.cpp": {
+      "bytes": 26308,
+      "sha256": "4c2f17d03970b724a6afcdd7890749795e7e13aec58d989e42c89e63252a03cb"
+    },
+    "src/verify_theorems.py": {
+      "bytes": 20340,
+      "sha256": "aa8bb5ca5af7926d9df9637f081ab058d120e4c170dffc9812adde6febef0159"
+    },
+    "trace/events.jsonl": {
+      "bytes": 2281,
+      "sha256": "e988e9d6b8e1a0457bd11c9bab84320d67959c93036f7e47cc0b3547997e7ab6"
+    },
+    "verify.sh": {
+      "bytes": 5635,
+      "sha256": "5019b0ed15b431d3d4540159993e9da3a9b0116b35d208137e505d411e6889b8"
+    }
+  },
+  "problem": "PC-012424",
+  "summary": {
+    "arch_a0_c2_neg": 598,
+    "arch_a0_rows": 1200,
+    "arch_branch_counts": "{\"(-1,-1)\": 48429, \"(-1,1)\": 49056, \"(1,-1)\": 48509, \"(1,1)\": 49399}",
+    "arch_conj_pairs": 96321,
+    "arch_iv_guaranteed_rows": 16880,
+    "arch_max_absz": "2.788300",
+    "arch_max_res": "3.415e-10",
+    "arch_max_unit_err": "3.347e-12",
+    "arch_min_det0": "0.294719",
+    "arch_roots_near_m": 0,
+    "arch_roots_per_row": "{\"3\": 5, \"4\": 45392, \"5\": 1904, \"6\": 609, \"7\": 84, \"8\": 6}",
+    "arch_rows": 48000,
+    "arch_s1_complex_rows": 124,
+    "arch_s1_real_rows": 54,
+    "arch_sheet_counts": "{\"++\": 198, \"+-\": 33596, \"-+\": 63969, \"--\": 97630}",
+    "arch_sheet_label_mismatch_rows": 48000,
+    "arch_total_roots": 195393,
+    "arch_unpaired_roots": 1307,
+    "archive_files_verified": 7,
+    "claim_type": "partial_result",
+    "fixed_canceled_roots": 0,
+    "fixed_deg12_rows": 48000,
+    "fixed_deg_lt12_rows": 0,
+    "fixed_iv_guarantee_failures": 0,
+    "fixed_legacy_replay_diff": 5,
+    "fixed_legacy_replay_roots": 195398,
+    "fixed_max_det_res": "1.221e-03",
+    "fixed_max_rel_res": "1.000e-18",
+    "fixed_max_root_absz": "2.814e+06",
+    "fixed_rows_with_s1_complex": 31691,
+    "fixed_rows_with_s1_real": 25309,
+    "fixed_s1c_sample_pole": "-3.4559466-1.914662i",
+    "fixed_s1c_verified_80d": true,
+    "fixed_sheet1_complex_roots": 63382,
+    "fixed_sheet1_real_roots": 33738,
+    "fixed_sheet2_res_roots": 107426,
+    "fixed_sheet3_res_roots": 162620,
+    "fixed_sheet4_res_roots": 84856,
+    "fixed_total_exact_roots": 576000,
+    "fixed_unit_above_offdiag_max": "7.177e-16",
+    "fixed_unit_above_row1_max": "3.306e-12",
+    "fixed_unit_above_row2_max": "3.306e-12",
+    "fixed_unit_above_sym_max": "0.000e+00",
+    "fixed_unit_elastic_s11_max": "1.332e-15",
+    "fixed_virtual_other_roots": 123978,
+    "lit_2212_mR_over_mN": "1.4537",
+    "lit_2509_p33_rel_diff": "0.002726",
+    "lit_2509_u_cut_MeV": "1178.983",
+    "lit_2611_formula_typos": 2,
+    "lit_2611_im_swap_caught": true,
+    "lit_2611_im_sys_exact": "+8/-7",
+    "lit_2611_im_sys_printed": "+7/-8",
+    "lit_2611_sR_im_mean": "566/7",
+    "lit_2611_sRp_mean_MeV": "1369.0-79.9i",
+    "lit_sources_count": 5,
+    "problem": "PC-012424",
+    "special_canceled_detected": true,
+    "special_degen_bg_deg": 10,
+    "special_ghost_res_err": "0.000e+00",
+    "special_ghost_res_s11": "64.1548662192",
+    "special_ghost_z": "-16.9574485509",
+    "special_ghost_z_err": "0.000e+00",
+    "special_swave_deg": 8,
+    "tamper_tests_rejected": "14/14",
+    "thm1_max_schwarz_err": "0.0",
+    "thm1_p0_deg": 8,
+    "thm1_p12_deg": 12,
+    "thm2_causal_pwave_res_s11": "-0.368643",
+    "thm2_det0_lower_bound": "0.281678",
+    "thm2_ghost_cases": 5,
+    "thm2_max_det_err": "1.727e-77",
+    "thm2_min_ghost_res_s11": "10.5425",
+    "thm2_min_herglotz_ratio": "0.176108",
+    "thm3_crit_angle_deg": "0.12243",
+    "thm3_dist_R_to_bp_MeV": "31.106",
+    "thm3_dist_Rp_to_bp_MeV": "36.296",
+    "thm3_pi_delta_bp_MeV": "1348.57-50.0i",
+    "thm3_toy_R_GeV": "1.370873-0.0598096i",
+    "thm3_toy_Rp_GeV": "1.348632-0.0785296i",
+    "thm3_toy_split_MeV": "29.071"
+  },
+  "tamper_command": "PYTHONDONTWRITEBYTECODE=1 bash verify.sh --tamper",
+  "tamper_tests_rejected": "14/14",
+  "verify_command": "PYTHONDONTWRITEBYTECODE=1 bash verify.sh"
+}

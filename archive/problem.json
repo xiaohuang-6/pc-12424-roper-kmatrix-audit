@@ -1,0 +1,76 @@
+{
+  "id": "PC-012424",
+  "no": 12424,
+  "title": "Roper resonance pole from coupled πN and ππN lattice QCD",
+  "summary": "Locate the Roper nucleon resonance's mass and width from lattice simulations of the strong force, coupling pion-nucleon and two-pion-nucleon scattering channels.",
+  "statement": "Determine the complex S-matrix pole position (mass and width) of the Roper nucleon resonance N(1440) from finite-volume lattice QCD energy spectra at or near physical light-quark masses in the isospin-1/2, spin-parity 1/2+ sector. The analysis must extract infinite-volume scattering amplitudes using a relativistic finite-volume quantization condition that couples the two-body pion-nucleon (pi N) channel with the interacting three-body two-pion-nucleon (pi pi N) channel (including resonant two-body subsystems such as pi Delta and sigma N) below omitted four-hadron inelastic thresholds, and analytically continue the coupled amplitude across the relevant two- and three-body branch cuts (including the complex pi Delta branch cut) to locate the resonance pole.",
+  "field": "high_energy",
+  "sub": "qcd-and-hadrons",
+  "also": [
+    "nuclear"
+  ],
+  "tags": [
+    "lattice QCD",
+    "finite-volume spectrum",
+    "coupled-channel scattering",
+    "resonance poles"
+  ],
+  "type": "computational_prediction",
+  "status": "partially_resolved",
+  "recently_solved": false,
+  "year": 2019,
+  "evidence": "E3",
+  "tier": "research_frontier",
+  "checked": "2026-12-05",
+  "sources": [
+    {
+      "title": "Lattice QCD and Three-particle Decays of Resonances",
+      "venue": "Annu. Rev. Nucl. Part. Sci. 69, 65–107",
+      "year": 2019,
+      "url": "https://arxiv.org/abs/1901.00483",
+      "role": "posed"
+    },
+    {
+      "venue": "arXiv (nucl-th)",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.17139",
+      "role": "progress"
+    },
+    {
+      "title": "Three-hadron dynamics from lattice QCD",
+      "venue": "PoS (CD2024) 007",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2504.00586",
+      "role": "restated as open"
+    },
+    {
+      "venue": "arXiv (nucl-th)",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.17139",
+      "role": "restated as open"
+    }
+  ],
+  "verification": "expert",
+  "still_open": "Determine the complex S-matrix pole position (mass and width) of the Roper nucleon resonance N(1440) from finite-volume lattice QCD energy spectra at or near physical light-quark masses in the isospin-1/2, spin-parity 1/2+ sector.",
+  "still_open_source": {
+    "url": "https://arxiv.org/abs/2504.00586",
+    "locator": "Abstract. Also Sec. 5, conclusion and outlook"
+  },
+  "settled": [
+    {
+      "text": "Derives the spinful Nππ formalism at maximal isospin, where the πN open channel is forbidden. The Roper has I=1/2.",
+      "url": "https://arxiv.org/abs/2509.24778",
+      "locator": ""
+    },
+    {
+      "text": "Develops a particle-dimer EFT and compares model energy levels with lattice data. It does not extract a first-principles coupled πN/ππN pole and residues. Read via the journal PDF.",
+      "url": "https://arxiv.org/abs/2212.02171",
+      "locator": ""
+    },
+    {
+      "text": "Extracts a pair of Roper poles and channel residues from a unitary fit using phenomenological πN input, and explicitly identifies future lattice application.",
+      "url": "https://arxiv.org/abs/2611.17139",
+      "locator": "Abstract and Secs. 3–4, pole fits and residues"
+    }
+  ]
+}

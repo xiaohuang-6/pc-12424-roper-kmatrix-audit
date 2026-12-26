@@ -1,0 +1,49 @@
+{
+  "problem_id": "PC-012424",
+  "compression": "gzip -9 -n",
+  "omitted_files": [
+    "run.sbatch",
+    "pack-*.out",
+    "pack-*.err",
+    "solve (compiled binary)",
+    "stage.txt"
+  ],
+  "files": {
+    "README.md": {
+      "bytes": 945,
+      "sha256": "2ad669727b50965d52fe97637ca9b8e9ccf6b97e9c017b1fd0ce328ccaa24421"
+    },
+    "problem.json": {
+      "bytes": 3468,
+      "sha256": "bcef108b0157c1767000468b207c44f79da4ef889c86f845a29816996621e089"
+    },
+    "results_0.json.gz": {
+      "bytes": 1217793,
+      "sha256": "b5278b094f93b4fa17f41190a4df805561de5ba4e48c424f1f8235386bb98c9a",
+      "uncompressed_bytes": 5033248,
+      "uncompressed_sha256": "201897f7685ab678712e739cab616870b6285724902e81a2e8f356a63437e6ee"
+    },
+    "results_1.json.gz": {
+      "bytes": 1219982,
+      "sha256": "a3f6f306af0e63b66d0b6592ad8acd0a52feb2500364ea6a50803a7b48090aeb",
+      "uncompressed_bytes": 5036026,
+      "uncompressed_sha256": "4a5e364c38e6564e5a5dcd08714744ac72c7623a090f54c28ce424a2b872f106"
+    },
+    "results_2.json.gz": {
+      "bytes": 1215481,
+      "sha256": "ab5f5cc41fea90d5bd8a6371756c9642f62edb0d88b278eecaef71d4523485b9",
+      "uncompressed_bytes": 5022398,
+      "uncompressed_sha256": "579fa09240c04c9441342c885e6abafc372ada2f0eaa77a0a04c777308965974"
+    },
+    "results_3.json.gz": {
+      "bytes": 1218806,
+      "sha256": "d5b6cb09ce52f90479522451463a8a776219fe0894242c01509b708f3364321b",
+      "uncompressed_bytes": 5036831,
+      "uncompressed_sha256": "e0bc5dd8b6b165ce37f0aedc6b975df6c2f22cc36c3a63fe59d0e65a994eabee"
+    },
+    "solve.cpp": {
+      "bytes": 3044,
+      "sha256": "849d81c8bf378448e52050a79fbed24a107eea7fd93f6175724458f615f6b3c8"
+    }
+  }
+}
